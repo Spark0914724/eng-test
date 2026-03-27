@@ -41,17 +41,14 @@ export const AuthPage: React.FC = () => {
         width: '100%',
         maxWidth: '400px'
       }}>
-        <h1 style={{ textAlign: 'center', marginBottom: '2rem', color: '#333' }}>
-          The Last of Guss
+        <h1 style={{ textAlign: 'center', marginBottom: '1.5rem', color: '#333' }}>
+          ВОЙТИ
         </h1>
-        <h2 style={{ textAlign: 'center', marginBottom: '2rem', color: '#666' }}>
-          Авторизация
-        </h2>
         
         <form onSubmit={handleSubmit}>
           <div style={{ marginBottom: '1rem' }}>
             <label style={{ display: 'block', marginBottom: '0.5rem', color: '#333' }}>
-              Логин:
+              Имя пользователя:
             </label>
             <input
               type="text"
@@ -118,15 +115,6 @@ export const AuthPage: React.FC = () => {
             {loading ? 'Вход...' : 'Войти'}
           </button>
         </form>
-
-        <div style={{
-          marginTop: '1rem',
-          fontSize: '0.9rem',
-          color: '#666',
-          textAlign: 'center'
-        }}>
-          Тестовые пользователи: roma/roma, admin/admin
-        </div>
       </div>
     </div>
   );

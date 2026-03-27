@@ -132,6 +132,10 @@ class ApiService {
     const user = this.decodeToken();
     return user?.role === 'admin';
   }
+
+  getUsername(): string {
+    return this.decodeToken()?.username ?? '';
+  }
 }
 
 export const apiService = new ApiService();
